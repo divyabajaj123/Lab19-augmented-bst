@@ -8,7 +8,7 @@ test: tests
 	./tests "$(try)"
 
 test-win:
-	g++ -std=c++11 tests.cpp stack.cpp queue.cpp -o tests.exe
+	g++ -std=c++11 tests.cpp bst.cpp -o tests.exe
 	.\tests.exe
 	
 clean:
